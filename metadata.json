@@ -1,0 +1,6 @@
+{
+  "name": "Docket",
+  "description": "Task management application with local account separation, CRUD task workflows, and real-time browser tab synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
